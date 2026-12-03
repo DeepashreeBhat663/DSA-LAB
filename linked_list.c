@@ -128,7 +128,7 @@ NODE delete_rear(NODE first)
     return first;
 }
 
-
+//counting the number of nodes
 int count(NODE first)
 {
     int c = 0;
@@ -231,6 +231,7 @@ void search(NODE first, int key)
 }
 
 
+
 int main(void)
 {
     NODE first = NULL;
@@ -313,12 +314,12 @@ int main(void)
 }
 
     } while (choice != 10);
+
     while (first != NULL)
 {
     NODE temp = first;
     first = first->next;
     free(temp);
 }
-
     return 0;
 }
